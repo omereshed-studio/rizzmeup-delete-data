@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Account Policy - Rizz me UP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #F4257B;
+            --secondary: #0EA5E9;
+            --background: #0F1115;
+            --surface: #1E1E1E;
+            --text-high: #FFFFFF;
+            --text-med: #A1A1AA;
+            --text-low: #52525B;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--background);
+            color: var(--text-high);
+            line-height: 1.6;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* Ambient Glows */
+        .glow {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(80px);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .glow-top-left {
+            top: -150px;
+            left: -150px;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(244, 37, 123, 0.15) 0%, transparent 70%);
+        }
+
+        .glow-bottom-right {
+            bottom: -150px;
+            right: -150px;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(14, 165, 233, 0.1) 0%, transparent 70%);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            position: relative;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding-top: 40px;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #F4257B 0%, #9333EA 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 8px;
+            display: inline-block;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--text-high);
+        }
+
+        .last-updated {
+            color: var(--text-med);
+            font-size: 14px;
+            margin-bottom: 40px;
+        }
+
+        .content {
+            background: rgba(30, 30, 30, 0.5);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            border: 1px border rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-top: 32px;
+            margin-bottom: 16px;
+            color: var(--primary);
+            border-bottom: 1px solid rgba(244, 37, 123, 0.1);
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-top: 24px;
+            margin-bottom: 12px;
+            color: var(--text-high);
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: var(--text-med);
+            font-size: 16px;
+        }
+
+        ul {
+            margin-bottom: 20px;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: var(--text-med);
+            font-size: 15px;
+        }
+
+        li strong {
+            color: var(--text-high);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-bottom: 40px;
+            color: var(--text-low);
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px 15px;
+            }
+
+            .content {
+                padding: 24px;
+            }
+
+            .logo {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="glow glow-top-left"></div>
+    <div class="glow glow-bottom-right"></div>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo">Rizz Me Up PRO</div>
+            <h1>Delete Account Policy</h1>
+            <p class="last-updated">Last Updated: March 9, 2026</p>
+        </div>
+
+        <div class="content">
+            <p>At <strong>Rizz me UP</strong>, we respect your privacy and provide you with the right to delete your
+                account and associated personal data.</p>
+
+            <h2>How to Delete Your Account</h2>
+            <div id="delete-account">
+                <p>You have the right to request the deletion of your account and all associated data. To do so, please
+                    follow these steps:</p>
+                <ul>
+                    <li><strong>Option 1 (Email):</strong> Send an email to <strong>omereshed.video@gmail.com</strong>
+                        with the subject "Account Deletion Request". Please include the email address associated with
+                        your account so we can verify your identity.</li>
+                    <li><strong>Option 2 (Support Form):</strong> Use the in-app support feature to send a message
+                        requesting deletion.</li>
+                </ul>
+            </div>
+
+            <h2>What Data gets Deleted?</h2>
+            <p>Upon receiving your request, we will delete your record from our authentication system and Firestore
+                database. This deletion includes:</p>
+            <ul>
+                <li>Your profile information (email, nickname, etc.)</li>
+                <li>Your personalized profile context used for generating "rizz" configurations</li>
+                <li>Your credit balance</li>
+                <li>Any temporary generated history</li>
+            </ul>
+
+            <h2>Data Retention</h2>
+            <p>Please note that purchase records and certain transactional data may be retained for accounting, billing,
+                and legal compliance purposes as required by law. These records will not be used for any other purposes.
+            </p>
+
+            <h2>Processing Time</h2>
+            <p>We process all account deletion requests within <strong>7 business days</strong> of receipt. You will
+                receive a confirmation email once the process is complete.</p>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Rizz me UP. All rights reserved.
+        </div>
+    </div>
+</body>
+
+</html>
